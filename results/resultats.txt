@@ -1,0 +1,3 @@
+Jeu public (test, 80 images, 201 instances) - modele yolov8n-seg, 15 epoques, 320 px, CPU
+Masques : P=0.805  R=0.682  mAP50=0.820  mAP50-95=0.498
+Boites  : P=0.805  R=0.682  mAP50=0.822  mAP50-95=0.535
