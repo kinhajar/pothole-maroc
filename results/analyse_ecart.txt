@@ -1,0 +1,15 @@
+Analyse de l'ecart public / Maroc (observations sur val_batch0)
+- Gros trous nets : bien detectes (confiance 0,8-0,9)
+- Rappel bas (0,34) : petits trous, trous multiples, surfaces granuleuses non detectes
+- Masques trop grands ou imprecis : mAP50-95 tres bas (0,16)
+- Plusieurs boites sur un meme trou, confiance faible (0,3)
+- Causes probables : revetement granuleux, lumiere orangee, eau, petits trous lointains (domain shift)
+- Limite : aucune photo sans nid-de-poule dans le test, fausses alertes non mesurables
+Observations sur val_batch1 :
+- 2 images sans aucune detection (petits trous en ombre, asphalte craquele granuleux)
+- Doublons de boites sur un meme trou (NMS), confiance souvent 0,3 a 0,5
+- Decoupage different : un trou annote en plusieurs morceaux, predit en une seule zone
+- Hypothese : imgsz=320 trop petit pour les petits trous des photos marocaines (a tester a 640
+Test imgsz=640 (sans re-entrainement) : masques P=0.342 R=0.220 mAP50=0.200 mAP50-95=0.101
+-> moins bon qu'a 320 : le modele est entraine a 320, changer la taille a l'evaluation degrade les resultats
+-> l'hypothese "imgsz trop petit" reste a tester par un re-entrainement a 640 (long sur CPU)
