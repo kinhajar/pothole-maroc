@@ -7,7 +7,7 @@ import numpy as np
 from ultralytics import YOLO
 
 ROOT = Path(r"C:\Users\pro\pothole-maroc")
-MODELE = ROOT / "results" / "baseline" / "weights" / "best.pt"
+MODELE = ROOT / "results" / "colab_640" / "weights" / "best.pt"
 IMAGES = ROOT / "data" / "maroc" / "pothole-maroc-seg.v2i.yolov8" / "test" / "images"
 SORTIE = ROOT / "results" / "gravite_exemples"
 
@@ -32,7 +32,7 @@ def annoter(model, chemin):
     """Detecte les trous, calcule leur gravite et dessine le resultat."""
     img = cv2.imread(str(chemin))
     h, w = img.shape[:2]
-    res = model.predict(img, imgsz=320, conf=0.25, device="cpu", verbose=False)[0]
+    res = model.predict(img, imgsz=640, conf=0.25, device="cpu", verbose=False)[0]
     calque = img.copy()
     etiquettes = []
     if res.masks is not None:

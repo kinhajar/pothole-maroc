@@ -1,3 +1,7 @@
 Jeu public (test, 80 images, 201 instances) - modele yolov8n-seg, 15 epoques, 320 px, CPU
 Masques : P=0.805  R=0.682  mAP50=0.820  mAP50-95=0.498
 Boites  : P=0.805  R=0.682  mAP50=0.822  mAP50-95=0.535
+Modele Colab (yolov8n-seg, 50 epoques, imgsz=640), test public (80 images, 201 instances)
+Masques : P=0.889  R=0.856  mAP50=0.942  mAP50-95=0.660
+Modele Colab, jeu marocain (57 images, 109 instances)
+Masques : P=0.478  R=0.412  mAP50=0.345  mAP50-95=0.171

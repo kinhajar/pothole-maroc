@@ -222,3 +222,4 @@ __marimo__/
 venv/
 *.pt
 runs/
+results/video_comptage.mp4
