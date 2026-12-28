@@ -8,7 +8,7 @@ from ultralytics import YOLO
 
 ROOT = Path(r"C:\Users\pro\pothole-maroc")
 MODELE = ROOT / "results" / "colab_640" / "weights" / "best.pt"
-IMAGES = ROOT / "data" / "maroc" / "pothole-maroc-seg.v2i.yolov8" / "test" / "images"
+IMAGES = ROOT / "data" / "maroc" / "pothole-maroc-seg.v3i.yolov8" / "test" / "images"
 SORTIE = ROOT / "results" / "gravite_exemples"
 
 # Seuils calcules sur le jeu d'entrainement (percentiles 33 % et 66 %)

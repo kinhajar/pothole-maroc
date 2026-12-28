@@ -5,7 +5,7 @@ import cv2
 import numpy as np
 
 ROOT = Path(r"C:\Users\pro\pothole-maroc")
-BASE = ROOT / "data" / "maroc" / "pothole-maroc-seg.v2i.yolov8" / "test"
+BASE = ROOT / "data" / "maroc" / "pothole-maroc-seg.v3i.yolov8" / "test"
 IMAGES = BASE / "images"
 LABELS = BASE / "labels"
 SORTIE = ROOT / "results" / "opencv_exemples"
