@@ -1,4 +1,4 @@
-# Détection des nids-de-poule sur les routes marocaines
+﻿# Détection des nids-de-poule sur les routes marocaines
 
 Projet de Vision par Ordinateur (FST Mohammedia, Pr. Ilham EL MOURABIT) – Hajar EZZAHER.
 
@@ -18,7 +18,7 @@ Les données (`data/`) et les modèles (`*.pt`) ne sont pas sur GitHub.
 ## Données
 
 - Jeu public : Roboflow Universe, *Pothole Segmentation Computer Vision Dataset* (Muhammad Moin, CC BY 4.0), 780 images (544 train, 156 valid, 80 test).
-- Jeu marocain : 57 photos de routes marocaines annotées à la main (Roboflow, segmentation), utilisées uniquement pour le test.
+- Jeu marocain : 60 photos de routes marocaines annotées à la main (Roboflow, segmentation), utilisées uniquement pour le test.
 
 ## Utilisation
 
@@ -52,8 +52,8 @@ La vidéo à analyser se place dans `data/maroc/video/video.mp4`.
 |---|---|---|---|---|
 | Public (test), baseline | 0,805 | 0,682 | 0,820 | 0,498 |
 | Public (test), modèle final | 0,889 | 0,856 | 0,942 | 0,660 |
-| Maroc, baseline | 0,561 | 0,339 | 0,343 | 0,161 |
-| Maroc, modèle final | 0,478 | 0,412 | 0,345 | 0,171 |
+| Maroc, baseline | 0,520 | 0,311 | 0,313 | 0,144 |
+| Maroc, modèle final | 0,466 | 0,388 | 0,317 | 0,156 |
 
 L'écart entre le jeu public et le jeu marocain vient surtout du changement de domaine
 (revêtements, lumière, petits trous, trous remplis d'eau).
@@ -63,3 +63,8 @@ L'écart entre le jeu public et le jeu marocain vient surtout du changement de d
 - Le jeu public contient des copies d'une même photo (augmentations), ce qui rend le score public optimiste.
 - La gravité dépend de la distance de prise de vue (perspective).
 - Le comptage vidéo n'a été testé que sur une courte vidéo de test.
+## Extension, notebook et modèle
+
+- `src/opencv_baseline.py` : approche classique OpenCV (extension), évaluée par IoU sur le jeu marocain.
+- `notebooks/train_colab_v2.ipynb` : entraînement de la version 2 sur Google Colab (50 époques, 640 pixels).
+- `results/colab_640/weights/best.pt` : modèle final (version 2), pour relancer les commandes ci-dessus.
