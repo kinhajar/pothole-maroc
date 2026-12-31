@@ -1,0 +1,6 @@
+path: C:/Users/pro/pothole-maroc/data/maroc/pothole-maroc-seg.v3i.yolov8
+train: test/images
+val: test/images
+test: test/images
+nc: 1
+names: ['Pothole']

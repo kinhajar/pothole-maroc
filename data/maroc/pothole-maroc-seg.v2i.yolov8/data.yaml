@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['pothole']
+
+roboflow:
+  workspace: hajar-ezzaher
+  project: pothole-maroc-seg
+  version: 2
+  license: Private
+  url: https://app.roboflow.com/hajar-ezzaher/pothole-maroc-seg/2
