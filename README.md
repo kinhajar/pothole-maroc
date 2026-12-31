@@ -13,7 +13,7 @@ venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 ```
 
-Les données (`data/`) ne sont pas sur GitHub. Seul le modèle final (`results/colab_640/weights/best.pt`) y est inclus.
+Le modèle final (`results/colab_640/weights/best.pt`), les 60 photos de test marocaines et la vidéo de comptage sont inclus. Le reste des données n'est pas sur GitHub.
 ## Données
 
 - Jeu public : Roboflow Universe, *Pothole Segmentation Computer Vision Dataset* (Muhammad Moin, CC BY 4.0), 780 images (544 train, 156 valid, 80 test).
